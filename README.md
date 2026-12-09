@@ -1,0 +1,1 @@
+# AI-Environmental-Suggestion-Platform
